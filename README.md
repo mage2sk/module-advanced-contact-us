@@ -6,6 +6,8 @@ The module takes over the `contact` frontend route ahead of `Magento_Contact`. W
 
 Product page: [kishansavaliya.com/magento-2-advanced-contact-us.html](https://kishansavaliya.com/magento-2-advanced-contact-us.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Replaces the `/contact` page and the `/contact/index/post` action with the module's own controllers.
@@ -211,7 +213,7 @@ The module has no uninstall script. The `panth_contact_submission` table and its
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-advanced-contact-us.html](https://kishansavaliya.com/magento-2-advanced-contact-us.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-advanced-contact-us/issues)
 
