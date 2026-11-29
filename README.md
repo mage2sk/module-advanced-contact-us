@@ -213,7 +213,7 @@ The module has no uninstall script. The `panth_contact_submission` table and its
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-advanced-contact-us.html](https://kishansavaliya.com/magento-2-advanced-contact-us.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-advanced-contact-us/issues)
 
